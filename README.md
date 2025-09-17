@@ -1,1 +1,1 @@
-# Bharath
+Kerala, nicknamed "God's Own Country," is a picturesque state in southwestern India, known for its vibrant culture, lush backwaters, and pristine beaches. It boasts high literacy rates, strong social welfare programs, and a significant heritage in art and foreign trade, attracting visitors with its unique traditions, Ayurvedic practices, and festivals.
